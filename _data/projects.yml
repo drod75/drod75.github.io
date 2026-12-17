@@ -1,16 +1,37 @@
-- title: "Blind-spot"
-  date: "February 2025 - May 2025"
+- title: "Blind‑spot"
+  date: "February 2025 – May 2025"
   image: "assets/images/project-blindspot.png"
   description:
     - Designed and optimized an end‑to‑end agent pipeline for the Blind Spot application, capturing real‑time camera frames, and feeding into a Google Gemini‑powered LangChain model, achieving 95% uptime in production.
     - Engineered and containerized a scalable Flask/Gunicorn backend on Render, continuous deployment, while implementing request‑level caching, history‑aware prompts, and secure API‑key’s to support concurrent users.
   link: https://blind-spot.app/
 
-- title: "Food Chain"
-  date: "October 2024 - December 2024"
+- title: "Food Chain"
+  date: "October 2024 – December 2024"
   image: "assets/images/project-food-chain.jpeg"
   description:
-    - Implemented a classification model by using Tensorflow with around a 70 percent success rate to perform food classification in order to inform users of what it is they are eating from a database of a variety of foods found most common in the United States.
-    - Trained the model with a database over 100 classes with a total of 100,000 images, trained the model on a variety of data implementing advanced training techniques to ensure the model was accurate and acceptable.
-    - Applied a Retrieval Augmented Generation (RAG) inside the application tied to a database of thousands of authentic recipes to provide users with recipes based on their query, combined 2 features to create a system of classification and Al and data driven creation.
+    - Implemented a classification model using TensorFlow with ~70% success rate to perform food classification, informing users of what they are eating from a diverse database of common U.S. foods.
+    - Trained the model on over 100 classes (~100k images), employing advanced techniques for accuracy and robustness.
+    - Applied Retrieval Augmented Generation (RAG) tied to a thousands‑of‑recipes database to provide recipe suggestions based on user queries, combining classification and AI-driven generation.
   link: https://huggingface.co/spaces/tonyliu404/FoodChain
+- title: "NYC Taxi Analysis"
+  date: "October 2026 – December 2026"
+  image: "assets/images/project-taxi-placeholder.png"
+  description:
+    - Built a scalable Python ETL pipeline to extract, clean, and transform 11.7M NYC taxi trip records using the SODA 3 API and Pandas, creating an analysis‑ready dataset for evaluating seasonal demand and operational patterns.
+    - Integrated taxi trip records, location lookup tables, and geospatial data in Tableau to compare intra‑borough and inter‑borough demand patterns across NYC.
+  link: "#"
+- title: "Data‑Lions – Transit Gap Analysis"
+  date: "September 2025 – September 2025"
+  image: "assets/images/project-transit-placeholder.png"
+  description:
+    - Optimized SQL query performance across 1M+ MTA transit records using efficient joins and index-aware filtering, achieving sub‑10‑minute execution times for large‑scale analysis.
+    - Consolidated four MTA transit datasets into an analytics-ready pipeline, engineering performance metrics across ~12 bus routes to support transit gap analysis and operational comparisons.
+  link: "#"
+- title: "Lai – AI Powered Fact Checker"
+  date: "January 2026 – May 2026"
+  image: "assets/images/project-factchecker-placeholder.png"
+  description:
+    - Developed an automated fact‑checking application using Python, LangChain, Tavily Search API, and Streamlit to extract debate claims and support real‑time verification against web sources.
+    - Automated transcript ingestion and claim‑verification workflows to reduce manual review requirements for long‑form debates, improving efficiency of the fact‑checking process.
+  link: "#"
